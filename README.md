@@ -11,6 +11,12 @@ The pipeline retrieves context, generates short answers with either Azure
 OpenAI or a local Ollama-compatible model, evaluates the answers with Ragas,
 and writes per-run CSV/XLSX result files.
 
+## 📄 Master's Thesis Report
+
+The complete Master's thesis report, including methodology, implementation, experimental evaluation, results, and conclusions, is available below.
+
+📘 **[View Master's Thesis Report](./Master_Thesis_Report_Shubhangi.pdf)**
+
 ## Repository Layout
 
 ```text
